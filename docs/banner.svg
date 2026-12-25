@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" aria-labelledby="name description" role="img">
+  <title id="name">NoteWeave</title>
+  <desc id="description">A charcoal and lavender notebook cover with a Markdown editor and preview illustration.</desc>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#28364c"/></pattern>
+    <linearGradient id="fog"><stop stop-color="#11151d"/><stop offset="60%" stop-color="#11151d" stop-opacity=".2"/><stop offset="100%" stop-color="#11151d" stop-opacity=".08"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="334" rx="18" fill="#11151d" stroke="#394863" stroke-width="2"/>
+  <rect x="472" y="12" width="716" height="312" rx="13" fill="url(#grid)" opacity=".8"/>
+  <path d="M468 12H1188V324H468z" fill="url(#fog)"/>
+  <rect x="62" y="43" width="36" height="36" rx="8" fill="#28324a" stroke="#56678e"/>
+  <path d="M70 50h20v22H70zM75 54v14m4-13 3 3 5-3m-8 9 3 3 5-3" stroke="#c1ceff" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="109" y="64" fill="#9caecc" font-family="ui-monospace,monospace" font-size="12" letter-spacing="3">ONCILLA LAB / NOTES</text>
+  <text x="54" y="160" fill="#edf1fd" font-family="system-ui,sans-serif" font-size="76" font-weight="720" letter-spacing="-5.5">NoteWeave<tspan fill="#b9c9ff">.</tspan></text>
+  <text x="63" y="210" fill="#aebdd8" font-family="system-ui,sans-serif" font-size="18">Keep the work, keep the words.</text>
+  <path d="M62 248h416" stroke="#364763"/>
+  <text x="63" y="275" fill="#a3b8de" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2">LOCAL / MARKDOWN / BACKUPS</text>
+  <rect x="568" y="63" width="565" height="221" rx="10" fill="#181f2c" stroke="#52658b"/>
+  <path d="M568 99h565m-281 0v185" fill="none" stroke="#394a69"/>
+  <g fill="#8397b9"><circle cx="585" cy="82" r="3"/><circle cx="596" cy="82" r="3"/><circle cx="607" cy="82" r="3"/></g>
+  <text x="622" y="85" fill="#a7b6d2" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.1">RELEASE CHECKLIST.md</text>
+  <text x="583" y="122" fill="#849abf" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.2">MARKDOWN</text>
+  <text x="869" y="122" fill="#849abf" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.2">LIVE PREVIEW</text>
+  <path d="M568 130h565" stroke="#303e55"/>
+  <g fill="#acd0f7" font-family="ui-monospace,monospace" font-size="12">
+    <text x="585" y="156"># A quiet release</text>
+    <text x="585" y="189">- [x] Validate user flow</text>
+    <text x="585" y="213">- [ ] Capture screenshots</text>
+    <text x="585" y="237">&gt; Stability first.</text>
+  </g>
+  <text x="869" y="159" fill="#e1e9fa" font-family="system-ui,sans-serif" font-size="18" font-weight="700">A quiet release</text>
+  <path d="M868 168h240" stroke="#485d7f"/>
+  <g fill="#a9d8c8" stroke="#95b5c7"><rect x="871" y="181" width="11" height="11" rx="2" fill="#284940"/><path d="m873 186 3 3 5-6" fill="none" stroke="#aeebd3" stroke-width="1.5"/></g>
+  <rect x="871" y="205" width="11" height="11" rx="2" fill="none" stroke="#8296ba"/>
+  <g fill="#c6d3ec" font-family="system-ui,sans-serif" font-size="11"><text x="890" y="191">Validate user flow</text><text x="890" y="215">Capture screenshots</text></g>
+  <rect x="868" y="228" width="241" height="32" rx="4" fill="#293d5c"/><path d="M868 228v32" stroke="#b1c2f5" stroke-width="3"/><text x="878" y="248" fill="#cbd8ef" font-family="system-ui,sans-serif" font-size="11">Stability first.</text>
+  <text x="575" y="307" fill="#8599be" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.2">NO UPLOADS OR REMOTE SYNC</text>
+</svg>

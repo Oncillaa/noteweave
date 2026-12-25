@@ -1,0 +1,10 @@
+{
+  "name": "noteweave",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local Markdown notebook with a safe preview and portable vault backups.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "scripts": { "start": "node server.mjs", "test": "node --test" }
+}
