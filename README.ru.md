@@ -1,4 +1,4 @@
-![NoteWeave — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![NoteWeave · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 <div align="center">
 
